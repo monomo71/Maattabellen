@@ -1,0 +1,15 @@
+node_modules
+dist
+.pnpm-store
+tmp
+public/generated
+.DS_Store
+*.log
+.env
+.env.local
+.vite
+*.tsbuildinfo
+vite.config.js
+vite.config.d.ts
+*.db
+*.db-journal

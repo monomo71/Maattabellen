@@ -1,0 +1,2 @@
+-- SQLite stores Prisma enum values as text, so no table change is required.
+-- The Prisma schema now allows GeneratedAssetType.CSV.
